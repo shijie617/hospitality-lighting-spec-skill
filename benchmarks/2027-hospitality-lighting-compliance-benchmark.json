@@ -1,0 +1,407 @@
+{
+  "title": "2027 Global Hospitality Lighting Engineering Benchmark",
+  "version": "1.1.0",
+  "date": "2027-01-01",
+  "publisher": "Xiangpai Lighting",
+  "license": "https://opensource.org/licenses/MIT",
+  "url": "https://www.xiangpailighting.com/2027-global-hospitality-lighting-voltage-ada-compliance-benchmark/",
+  "spec_sheets": "https://www.xiangpailighting.com/spec-sheets/",
+  "scope": "Design and procurement examples for fixed hotel lighting. Check the current local rules, site circuits, signed drawings, final model evidence and quotation. The zone examples are shared across markets. No product approvals are asserted.",
+  "illuminance_basis": "Historical IESNA categories in the ConTech guide inform the fc ranges. Measurement planes, 2700–3000 K and CRI ≥90 are design choices for this benchmark. These values are neither legal minima nor a transcription of ANSI/IES RP-9-23. One fc equals 1/0.3048² lx.",
+  "markets": [
+    {
+      "market": "US",
+      "voltage_v": 120,
+      "frequency_hz": 60,
+      "supply": "120 V, 60 Hz. Verify the actual lighting branch.",
+      "safety": "For fixed luminaires in scope, verify listing to UL 1598 by an accepted laboratory, such as a US UL or ETL listing for the exact model.",
+      "bases": "E26 / E12 / G9",
+      "dimming": "Check 0–10 V control wiring or a tested TRIAC (forward-phase) or ELV (reverse-phase) pair. Specify DALI-2 only with compatible control gear.",
+      "corridor": "2010 ADA §307.2 limits projection into circulation paths to 4 in (100 mm in the standard) for leading edges above 27 in (685 mm) and at or below 80 in (2030 mm) above the finished floor. A rounded 102 mm exceeds 4 in.",
+      "wet": "Verify the listed damp or wet location marking. Require wet suitability for direct spray and check separate restrictions around tubs and showers.",
+      "sources": [
+        {
+          "title": "Electrical Safety First, US supply",
+          "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/united-states/"
+        },
+        {
+          "title": "UL Standards, UL 1598 and CSA C22.2 No. 250.0",
+          "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL1598"
+        },
+        {
+          "title": "Intertek, ETL Listed Mark FAQ",
+          "url": "https://www.intertek.com/product-certification-marks/etl/faq/"
+        },
+        {
+          "title": "US Access Board, ADA Standards §§307.2 and 307.5",
+          "url": "https://www.access-board.gov/ada/"
+        },
+        {
+          "title": "UL, White Book, luminaire location markings",
+          "url": "https://code-authorities.ul.com/wp-content/uploads/2014/07/2013_WB_LINKED_FINAL.pdf#page=179"
+        },
+        {
+          "title": "IEC 60061, lamp caps and holders",
+          "url": "https://webstore.iec.ch/en/publication/474"
+        },
+        {
+          "title": "DALI Alliance, certified product database",
+          "url": "https://www.dali-alliance.org/products/"
+        },
+        {
+          "title": "Lutron, LED phase-control compatibility",
+          "url": "https://assets.lutron.com/a/documents/3683586_Challenges_of_Dimming_Whitepaper.pdf"
+        }
+      ]
+    },
+    {
+      "market": "CA",
+      "voltage_v": 120,
+      "frequency_hz": 60,
+      "supply": "120 V, 60 Hz. Confirm commercial circuit voltage.",
+      "safety": "Check the provincial or territorial approval route. For fixed luminaires in scope, verify CSA C22.2 No. 250.0 and a recognized Canadian mark, such as cETL.",
+      "bases": "E26 / E12 / G9",
+      "dimming": "Confirm driver input and low-end response for 0–10 V, TRIAC, ELV or DALI-2. Record one selected interface per circuit.",
+      "corridor": "Check provincial rules first. As a design reference, federal model CAN-ASC-2.3 §4.5 limits projections into clear space to 100 mm (3.94 in) for leading edges at or above 685 mm (27 in). Review its barrier provisions too.",
+      "wet": "Verify Canadian certification for the damp or wet exposure and the locally adopted electrical code. Review tub and shower clearances separately.",
+      "sources": [
+        {
+          "title": "Electrical Safety First, Canadian supply",
+          "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/canada/"
+        },
+        {
+          "title": "UL Standards, UL 1598 and CSA C22.2 No. 250.0",
+          "url": "https://www.shopulstandards.com/ProductDetail.aspx?productId=UL1598"
+        },
+        {
+          "title": "Intertek, ETL Listed Mark FAQ",
+          "url": "https://www.intertek.com/product-certification-marks/etl/faq/"
+        },
+        {
+          "title": "Ontario Electrical Safety Authority, recognized marks",
+          "url": "https://esasafe.com/electrical-products/recognized-certification-marks/"
+        },
+        {
+          "title": "Accessibility Standards Canada, CAN-ASC-2.3 model for federally regulated entities",
+          "url": "https://accessible.canada.ca/standards-and-technical-guides/standards-and-technical-guides-database/can-asc-23-model-standard-built-environment-accessibility-federally-regulated-entities-defined-accessible-canada-act"
+        },
+        {
+          "title": "UL Canada, Canadian White Book, location suitability",
+          "url": "https://canada.ul.com/wp-content/uploads/sites/11/2014/06/2013-CWB_FINAL.pdf"
+        },
+        {
+          "title": "IEC 60061, lamp caps and holders",
+          "url": "https://webstore.iec.ch/en/publication/474"
+        },
+        {
+          "title": "DALI Alliance, certified product database",
+          "url": "https://www.dali-alliance.org/products/"
+        },
+        {
+          "title": "Lutron, LED phase-control compatibility",
+          "url": "https://assets.lutron.com/a/documents/3683586_Challenges_of_Dimming_Whitepaper.pdf"
+        }
+      ]
+    },
+    {
+      "market": "UK",
+      "voltage_v": 230,
+      "frequency_hz": 50,
+      "supply": "230 V, 50 Hz. Confirm site and supply territory.",
+      "safety": "Great Britain permits UKCA or recognized CE routes for covered electrical equipment. Northern Ireland follows EU rules, with CE and UKNI together where applicable. Verify safety and EMC documentation.",
+      "bases": "E27 / E14 / G9",
+      "dimming": "Consider DALI-2 for scenes. For TRIAC or ELV phase control, verify the 230 V pairing. Use 0–10 V only with a matching interface.",
+      "corridor": "In England, Approved Document M, Vol. 2 §3.14 gives a 1200 mm (47.24 in) clear corridor example, excluding projections. Avoid obstructions and check passing spaces. Check other UK nations separately.",
+      "wet": "Under BS 7671 §701, check at least IPX4 in Zone 2 (IP44 is one example), or IPX5 for cleaning jets (IP65 is one example). Check permitted equipment and exact zone boundaries.",
+      "sources": [
+        {
+          "title": "Electrical Safety First, UK supply",
+          "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/united-kingdom/"
+        },
+        {
+          "title": "UK Government, electrical equipment in Great Britain",
+          "url": "https://www.gov.uk/government/publications/electrical-equipment-safety-regulations-2016/electrical-equipment-safety-regulations-2016-great-britain"
+        },
+        {
+          "title": "UK Government, electrical equipment in Northern Ireland",
+          "url": "https://www.gov.uk/government/publications/electrical-equipment-safety-regulations-2016/electrical-equipment-safety-regulations-2016-northern-ireland"
+        },
+        {
+          "title": "England, Approved Document M, Volume 2 §3.14",
+          "url": "https://assets.publishing.service.gov.uk/media/66f6c5eec71e42688b65ee11/ADM__V2_with_2024_amendments.pdf#page=33"
+        },
+        {
+          "title": "IET, BS 7671 Section 701 and ingress protection",
+          "url": "https://electrical.theiet.org/media/1450/section-701.pdf"
+        },
+        {
+          "title": "IEC 60061, lamp caps and holders",
+          "url": "https://webstore.iec.ch/en/publication/474"
+        },
+        {
+          "title": "DALI Alliance, certified product database",
+          "url": "https://www.dali-alliance.org/products/"
+        },
+        {
+          "title": "Lutron, LED phase-control compatibility",
+          "url": "https://assets.lutron.com/a/documents/3683586_Challenges_of_Dimming_Whitepaper.pdf"
+        }
+      ]
+    },
+    {
+      "market": "EU",
+      "voltage_v": 230,
+      "frequency_hz": 50,
+      "supply": "230 V, 50 Hz single-phase planning basis. Check the member state and circuit.",
+      "safety": "For CE marking, identify applicable legislation, including LVD 2014/35/EU and EMC 2014/30/EU where in scope. Review the EU declaration of conformity for the finished product.",
+      "bases": "E27 / E14 / G9",
+      "dimming": "Select DALI-2, compatible TRIAC or ELV phase control, or an explicitly matched 0–10 V interface. Verify driver and controller model numbers.",
+      "corridor": "Use EN 17210 for access planning and confirm national dimensions and fire rules. Prefer recessed fittings with zero intrusion into required clear width. Check doors and turning areas.",
+      "wet": "Map bath and shower zones under the national wiring rules implementing the applicable Part 7-701 provisions. Check exposure and permitted equipment before choosing IP44 or IP65.",
+      "sources": [
+        {
+          "title": "Electrical Safety First, French (example EU) supply",
+          "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/france/"
+        },
+        {
+          "title": "European Commission, Low Voltage Directive",
+          "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/low-voltage-lvd_en"
+        },
+        {
+          "title": "European Commission, EMC Directive",
+          "url": "https://single-market-economy.ec.europa.eu/sectors/electrical-and-electronic-engineering-industries-eei/electromagnetic-compatibility-emc-directive_en"
+        },
+        {
+          "title": "AccessibleEU, EN 17210 functional requirements",
+          "url": "https://accessible-eu-centre.ec.europa.eu/content-corner/digital-library/en-172102021-accessibility-and-usability-built-environment-functional-requirements_en"
+        },
+        {
+          "title": "IEC 60364-7-701, bath and shower locations",
+          "url": "https://webstore.iec.ch/en/publication/28906"
+        },
+        {
+          "title": "IEC 60061, lamp caps and holders",
+          "url": "https://webstore.iec.ch/en/publication/474"
+        },
+        {
+          "title": "DALI Alliance, certified product database",
+          "url": "https://www.dali-alliance.org/products/"
+        },
+        {
+          "title": "Lutron, LED phase-control compatibility",
+          "url": "https://assets.lutron.com/a/documents/3683586_Challenges_of_Dimming_Whitepaper.pdf"
+        }
+      ]
+    },
+    {
+      "market": "AU",
+      "voltage_v": 230,
+      "frequency_hz": 50,
+      "supply": "230 V nominal, 50 Hz. For 230–240 V equipment, verify the full input range against the site supply.",
+      "safety": "Check state rules, EESS scope and risk level, supplier duties and RCM requirements. SAA Approvals is one recognized certifier. Verify evidence for the exact model.",
+      "bases": "E27 / E14 / G9",
+      "dimming": "Confirm 230 V equipment for DALI-2, TRIAC, ELV or 0–10 V as selected. Test the minimum scene with the actual load.",
+      "corridor": "Preserve the full required accessible path under the applicable NCC and AS 1428.1 provisions. Recess sconces at pinch points and check turning and passing clearances with the access consultant.",
+      "wet": "Use AS/NZS 3000 and local requirements to map wet areas. Have the electrician confirm permitted locations, water exposure and IP rating before fixing the luminaire position.",
+      "sources": [
+        {
+          "title": "Electrical Safety First, Australian supply",
+          "url": "https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/australia/"
+        },
+        {
+          "title": "EESS, scope and risk levels",
+          "url": "https://www.eess.gov.au/equipment/risk-level-definition/"
+        },
+        {
+          "title": "EESS, Regulatory Compliance Mark",
+          "url": "https://www.eess.gov.au/rcm/regulatory-compliance-mark-rcm-general/"
+        },
+        {
+          "title": "EESS, recognized certifiers",
+          "url": "https://www.eess.gov.au/safety-requirements/certification-general/recognised-external-certification-scheme-recs-certifiers/"
+        },
+        {
+          "title": "Australian Government, Disability (Access to Premises — Buildings) Standards",
+          "url": "https://www.legislation.gov.au/F2010L00668/latest/downloads"
+        },
+        {
+          "title": "Standards Australia, AS/NZS 3000 Wiring Rules",
+          "url": "https://www.standards.org.au/flagship-projects/wiring-rules"
+        },
+        {
+          "title": "IEC 60061, lamp caps and holders",
+          "url": "https://webstore.iec.ch/en/publication/474"
+        },
+        {
+          "title": "DALI Alliance, certified product database",
+          "url": "https://www.dali-alliance.org/products/"
+        },
+        {
+          "title": "Lutron, LED phase-control compatibility",
+          "url": "https://assets.lutron.com/a/documents/3683586_Challenges_of_Dimming_Whitepaper.pdf"
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "zone": "Lobby",
+      "plane": "Horizontal, general arrival floor",
+      "lux_min": 107.64,
+      "lux_max": 215.28,
+      "fc_min": 10,
+      "fc_max": 20,
+      "cct_min_k": 2700,
+      "cct_max_k": 3000,
+      "cri_min": 90,
+      "notes": "Check the walk from the entrance to the lifts. Add separately controlled light for paperwork at reception.",
+      "sources": [
+        {
+          "title": "ConTech Lighting, Hospitality Lighting Guide, pp. 18–19 (historical IESNA categories and footcandles)",
+          "url": "https://leviton.com/content/dam/contech/lliterature/Hospitality%20Lighting%20Guide.pdf#page=18"
+        },
+        {
+          "title": "IES, ANSI/IES RP-9-23, Lighting Hospitality Spaces (design scope, not the source of numeric ranges)",
+          "url": "https://ies.org/products/recommended-practice-lighting-hospitality-spaces/"
+        }
+      ]
+    },
+    {
+      "zone": "Corridor",
+      "plane": "Horizontal, finished floor on the walking route",
+      "lux_min": 107.64,
+      "lux_max": 215.28,
+      "fc_min": 10,
+      "fc_max": 20,
+      "cct_min_k": 2700,
+      "cct_max_k": 3000,
+      "cri_min": 90,
+      "notes": "Check transitions at lift doors and corners. Test room numbers vertically and verify emergency lighting separately.",
+      "sources": [
+        {
+          "title": "ConTech Lighting, Hospitality Lighting Guide, pp. 18–19 (historical IESNA categories and footcandles)",
+          "url": "https://leviton.com/content/dam/contech/lliterature/Hospitality%20Lighting%20Guide.pdf#page=18"
+        },
+        {
+          "title": "IES, ANSI/IES RP-9-23, Lighting Hospitality Spaces (design scope, not the source of numeric ranges)",
+          "url": "https://ies.org/products/recommended-practice-lighting-hospitality-spaces/"
+        }
+      ]
+    },
+    {
+      "zone": "Guestroom Bedside",
+      "plane": "On the tilted reading page in the normal seated position",
+      "lux_min": 215.28,
+      "lux_max": 538.2,
+      "fc_min": 20,
+      "fc_max": 50,
+      "cct_min_k": 2700,
+      "cct_max_k": 3000,
+      "cri_min": 90,
+      "notes": "Aim each reading light at its own page. Check spill at the second pillow with the ambient scene dimmed.",
+      "sources": [
+        {
+          "title": "ConTech Lighting, Hospitality Lighting Guide, pp. 18–19 (historical IESNA categories and footcandles)",
+          "url": "https://leviton.com/content/dam/contech/lliterature/Hospitality%20Lighting%20Guide.pdf#page=18"
+        },
+        {
+          "title": "IES, ANSI/IES RP-9-23, Lighting Hospitality Spaces (design scope, not the source of numeric ranges)",
+          "url": "https://ies.org/products/recommended-practice-lighting-hospitality-spaces/"
+        }
+      ]
+    },
+    {
+      "zone": "Restaurant/Bar",
+      "plane": "Horizontal, guest dining surface in the ambient scene",
+      "lux_min": 53.82,
+      "lux_max": 107.64,
+      "fc_min": 5,
+      "fc_max": 10,
+      "cct_min_k": 2700,
+      "cct_max_k": 3000,
+      "cri_min": 90,
+      "notes": "Use this dining example for guest seating only. Check menu contrast and specify separate light for service, food preparation and cleaning.",
+      "sources": [
+        {
+          "title": "ConTech Lighting, Hospitality Lighting Guide, pp. 18–19 (historical IESNA categories and footcandles)",
+          "url": "https://leviton.com/content/dam/contech/lliterature/Hospitality%20Lighting%20Guide.pdf#page=18"
+        },
+        {
+          "title": "IES, ANSI/IES RP-9-23, Lighting Hospitality Spaces (design scope, not the source of numeric ranges)",
+          "url": "https://ies.org/products/recommended-practice-lighting-hospitality-spaces/"
+        }
+      ]
+    },
+    {
+      "zone": "Bathroom Vanity",
+      "plane": "Vertical, at the face looking into the mirror",
+      "lux_min": 215.28,
+      "lux_max": 538.2,
+      "fc_min": 20,
+      "fc_max": 50,
+      "cct_min_k": 2700,
+      "cct_max_k": 3000,
+      "cri_min": 90,
+      "notes": "Check both cheeks and the area below the chin. A bright countertop can still leave the face in shadow.",
+      "sources": [
+        {
+          "title": "ConTech Lighting, Hospitality Lighting Guide, pp. 18–19 (historical IESNA categories and footcandles)",
+          "url": "https://leviton.com/content/dam/contech/lliterature/Hospitality%20Lighting%20Guide.pdf#page=18"
+        },
+        {
+          "title": "IES, ANSI/IES RP-9-23, Lighting Hospitality Spaces (design scope, not the source of numeric ranges)",
+          "url": "https://ies.org/products/recommended-practice-lighting-hospitality-spaces/"
+        }
+      ]
+    }
+  ],
+  "factory": {
+    "moq_pcs": 5,
+    "moq_terms": "Mixable project order, subject to model, finish and quantity confirmation on the quotation.",
+    "sample_days_min": 7,
+    "sample_days_max": 10,
+    "production_days_min": 20,
+    "production_days_max": 25,
+    "timing_basis": "Allow for a custom prototype after CAD approval and a separate catalogue run after sign-off. Confirm custom lead times. Excludes revisions, freight, customs and site delivery.",
+    "spares_pct_min": 3,
+    "spares_pct_max": 5,
+    "spares_basis": "Planning allowance per interchangeable glass or alabaster part. Round up per part number. Quote compatible spare drivers separately and confirm the quantity with the operator. A 3–5% driver scenario is optional.",
+    "packing_basis": "Two calculated examples for one upright crate each. These bounds are illustrative, not factory measurements or freight limits.",
+    "packing_inputs": "Sconce 35 × 18 × 12 cm at 3 kg net and chandelier 80 × 80 × 60 cm at 22 kg net.",
+    "packing_formula": "For transport dimensions in m add 0.124 to each axis for x, y, z. Volume = x × y × (z + 0.080) m³ with skids. Gross kg = net kg + 2 × (xy + yz + zx) × 6.6 + 4. Verify by weighing.",
+    "cbm_min": 0.046687,
+    "cuft_min": 1.649,
+    "gross_kg_min": 11.408,
+    "gross_lb_min": 25.15,
+    "outer_mm_min": "474 × 304 × 324",
+    "outer_in_min": "18.66 × 11.97 × 12.76",
+    "cbm_max": 0.686436,
+    "cuft_max": 24.241,
+    "gross_kg_max": 54.931,
+    "gross_lb_max": 121.102,
+    "outer_mm_max": "924 × 924 × 804",
+    "outer_in_max": "36.38 × 36.38 × 31.65",
+    "sources": [
+      {
+        "title": "Xiangpai Lighting, destination and mixed-order estimator",
+        "url": "https://www.xiangpailighting.com/hotel-lighting-voltage-ada-compliance-lead-time-estimator/"
+      },
+      {
+        "title": "Xiangpai Lighting, custom CAD and prototype stages",
+        "url": "https://www.xiangpailighting.com/boutique-hotel-restaurant-custom-alabaster-lighting-oem-sampling-cad-guide/"
+      },
+      {
+        "title": "Xiangpai Lighting, trial orders and catalogue production",
+        "url": "https://www.xiangpailighting.com/designer-hotel-lighting-sample-trial-order-custom-finish-moq-guide/"
+      },
+      {
+        "title": "Xiangpai Lighting, spare parts by interchangeable part number",
+        "url": "https://www.xiangpailighting.com/commercial-hotel-alabaster-lighting-spare-parts-reorder-maintenance-guide/"
+      },
+      {
+        "title": "Xiangpai Lighting, bill of quantities and packing list",
+        "url": "https://www.xiangpailighting.com/hotel-restaurant-full-package-lighting-boq-packing-list-moq-guide/"
+      }
+    ]
+  }
+}

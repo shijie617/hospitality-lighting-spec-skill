@@ -2,6 +2,12 @@
 
 An MIT-licensed Agent Skill and offline calculator for architects, interior designers, lighting and MEP engineers, and developers building fixture schedules. Python 3.9+ is sufficient for every calculation. No model, account or network connection is required to run the CLI.
 
+## Open benchmark · v1.1.0
+
+The [2027 hospitality lighting benchmark](benchmarks/README.md) adds five market profiles (US, CA, UK, EU and AU), five hotel tasks and two reproducible crate examples. Review voltage, safety evidence, lamp bases, controls, corridor projection, wet locations, illuminance and factory planning in one schedule.
+
+Use the [JSON reference](benchmarks/2027-hospitality-lighting-compliance-benchmark.json) for nested data or the [25-row CSV](benchmarks/2027-hospitality-lighting-compliance-benchmark.csv) for a room schedule. The [published benchmark](https://www.xiangpailighting.com/2027-global-hospitality-lighting-voltage-ada-compliance-benchmark/) explains the design assumptions and links to [model tear sheets](https://www.xiangpailighting.com/spec-sheets/). The new offline tests compare every export row, check dual units and verify source coverage. The existing CLI defaults are unchanged.
+
 ## Install
 
 ```sh
