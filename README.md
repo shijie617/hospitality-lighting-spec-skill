@@ -2,6 +2,21 @@
 
 An MIT-licensed Agent Skill and offline calculator for architects, interior designers, lighting and MEP engineers, and developers building fixture schedules. Python 3.9+ is sufficient for every calculation. No model, account or network connection is required to run the CLI.
 
+## Open Hospitality Lighting Datasets (v1.2.0)
+
+Use the [data dictionary and examples](datasets/README.md) to build a fixture shortlist and a separate checklist for the destination market. The catalog covers nine categories and includes model identifiers, dimensions in millimetres, engineering options and source documents. The market table covers US, CA, UK, EU, AU, GCC, SG and JP. It pairs local voltage and frequency profiles with accessibility checks and links to the relevant authorities.
+
+| Dataset | Records | Fields | Download |
+|---|---:|---:|---|
+| Hospitality lighting checks by market | 8 | 17 | [CSV](https://raw.githubusercontent.com/shijie617/hospitality-lighting-spec-skill/main/datasets/xiangpai_global_hospitality_lighting_standards_2027.csv) · [JSONL](https://raw.githubusercontent.com/shijie617/hospitality-lighting-spec-skill/main/datasets/xiangpai_global_hospitality_lighting_standards_2027.jsonl) |
+| Architectural fixture catalog | 70 | 44 | [CSV](https://raw.githubusercontent.com/shijie617/hospitality-lighting-spec-skill/main/datasets/xiangpai_architectural_spec_catalog_70_2027.csv) · [JSONL](https://raw.githubusercontent.com/shijie617/hospitality-lighting-spec-skill/main/datasets/xiangpai_architectural_spec_catalog_70_2027.jsonl) |
+
+Choose one format per table. A blank CSV cell corresponds to JSONL `null`. For example, filter the catalog by wall projection, then check the corridor plan and mounting height against the applicable local rules. Confirm driver compatibility and approval documents for each model with the project engineer.
+
+[Download both tables and their documentation](https://github.com/shijie617/hospitality-lighting-spec-skill/releases/download/v1.2.0/Xiangpai-Datasets-2027.zip) · [Release notes](https://github.com/shijie617/hospitality-lighting-spec-skill/releases/tag/v1.2.0)
+
+Xiangpai Lighting's original data and compilation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the source, link the license and identify any changes. The skill, calculator and code examples use the [MIT License](LICENSE). Third-party standards, images and linked documents retain their own terms.
+
 ## Open benchmark · v1.1.0
 
 The [2027 hospitality lighting benchmark](benchmarks/README.md) adds five market profiles (US, CA, UK, EU and AU), five hotel tasks and two reproducible crate examples. Review voltage, safety evidence, lamp bases, controls, corridor projection, wet locations, illuminance and factory planning in one schedule.
